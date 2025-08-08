@@ -1,30 +1,30 @@
 <!DOCTYPE html>
-<html>
-<head>
-    <title>Enviar SMS</title>
-</head>
-<body>
-    <h1>Enviar SMS com Sinch</h1>
-    <p><strong>Aviso:</strong> As credenciais abaixo são exemplos. Substitua por valores reais do dashboard da Sinch (https://dashboard.sinch.com). O <strong>Service Plan ID</strong> e <strong>Sinch Number</strong> fornecidos podem não ser válidos, e a região <strong>BR</strong> pode não ser suportada.</p>
-    <form method="POST">
-        <h3>Credenciais da Sinch</h3>
-        <label>Service Plan ID:</label><input type="text" name="service_plan_id" value="xms_test" required><br>
-        <label>API Token:</label><input type="text" name="api_token" value="98ad70df09524765b4346c8f04350aa8" required><br>
-        <label>Sinch Number (ex: +1234567890):</label><input type="text" name="sinch_number" value="605001" required><br>
-        <label>Região:</label>
-        <select name="region" required>
-            <option value="us">US</option>
-            <option value="eu">EU</option>
-            <option value="br" selected>BR</option>
-        </select><br>
-        <h3>Dados do SMS</h3>
-        <label>Número de destino (ex: +5511999999999):</label><input type="text" name="to_number" value="+5511967039339" required><br>
-        <label>Mensagem:</label><textarea name="sms_message" required>Teste envio SMS API Sinch</textarea><br>
-        <input type="submit" value="Enviar SMS">
-    </form>
-    {% if message %}
-        <p>{{ message }}</p>
-    {% endif %}
-    <a href="/logout">Sair</a>
-</body>
-</html>
+  <html>
+  <head>
+      <title>Enviar SMS</title>
+  </head>
+  <body>
+      <h1>Enviar SMS com Sinch</h1>
+      <p><strong>Aviso:</strong> As credenciais abaixo são exemplos. Substitua por valores reais do dashboard da Sinch (https://dashboard.sinch.com). O <strong>Service Plan ID</strong> e <strong>Sinch Number</strong> fornecidos podem não ser válidos, e a região <strong>BR</strong> pode não ser suportada.</p>
+      <form method="POST">
+          <h3>Credenciais da Sinch</h3>
+          <label>Service Plan ID:</label><input type="text" name="service_plan_id" value="xms_test" required><br>
+          <label>API Token:</label><input type="text" name="api_token" value="98ad70df09524765b4346c8f04350aa8" required><br>
+          <label>Sinch Number (ex: +1234567890):</label><input type="text" name="sinch_number" value="605001" required><br>
+          <label>Região:</label>
+          <select name="region" required>
+              <option value="us">US</option>
+              <option value="eu">EU</option>
+              <option value="br" selected>BR</option>
+          </select><br>
+          <h3>Dados do SMS</h3>
+          <label>Número de destino (ex: +5511999999999):</label><input type="text" name="to_number" value="+5511967039339" required><br>
+          <label>Mensagem:</label><textarea name="sms_message" required>Teste envio SMS API Sinch</textarea><br>
+          <input type="submit" value="Enviar SMS">
+      </form>
+      {% if message %}
+          <p>{{ message }}</p>
+      {% endif %}
+      <a href="/logout">Sair</a>
+  </body>
+  </html>
